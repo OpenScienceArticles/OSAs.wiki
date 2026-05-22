@@ -138,6 +138,13 @@ Lütfen aşağıdaki düzenlemeleri yapınız:
 - Bu bilgileri lütfen referanslar bölümüne ekleyiniz.
   
 ---
+
+**Google Scholar:  Open Science Articles (OSAs)**
+
+https://scholar.google.com/citations?hl=en&user=oCzePg4AAAAJ
+
+---
+
 ### 📘 Published Articles
 
 ## 📰 Yayınlanan Makaleler
@@ -654,5 +661,4 @@ Total 104 publications found: Toplam 104 yayın bulundu.
    URL: https://zenodo.org/records/15234044
 
 ---
-
 
